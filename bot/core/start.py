@@ -4,7 +4,6 @@ from aiogram.enums import ParseMode
 from loguru import logger
 
 from core.database import database_shutdown
-from handler import start_router
 
 
 def setup_handlers(dp: Dispatcher) -> None:
